@@ -1,2 +1,119 @@
-# halal
-halal fin
+# 🌙 حلال فين - Halal Financial SaaS Platform
+
+منصة مالية إسلامية متكاملة توفر خدمات التمويل، الاستثمار، الزكاة، والتدقيق الشرعي.
+
+## ✨ المميزات
+
+- 🏦 **التمويل**: حاسبة تمويل ومقارنة عروض البنوك الإسلامية
+- 📈 **الاستثمار**: لوحة استثمار، سوق الصكوك، والصناديق الحلال
+- 💰 **الزكاة**: حاسبة الزكاة الآلية وتتبع الصدقات
+- ✅ **التدقيق الشرعي**: فاحص الامتثال بالذكاء الاصطناعي
+- 🌐 **دعم اللغتين**: العربية والإنجليزية مع RTL كامل
+- 📱 **متجاوب**: تصميم متجاوب للويب والموبايل
+
+## 🚀 التقنيات المستخدمة
+
+- **Frontend**: React 18 + TypeScript + Vite
+- **Styling**: Tailwind CSS + shadcn/ui
+- **i18n**: react-i18next
+- **Charts**: Recharts
+- **Backend**: Supabase (PostgreSQL + Auth)
+- **Routing**: React Router v6
+
+## 📦 التثبيت والتشغيل المحلي
+
+```bash
+# تثبيت المكتبات
+npm install
+
+# تشغيل المشروع محلياً
+npm run dev
+
+# بناء المشروع للإنتاج
+npm run build
+
+# معاينة البناء
+npm run preview
+```
+
+## 🌍 النشر على الإنترنت
+
+### الطريقة 1: Vercel (الموصى بها)
+
+1. **إنشاء Repository على GitHub:**
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/halal-fin-saas.git
+git push -u origin main
+```
+
+2. **النشر على Vercel:**
+   - اذهب إلى [vercel.com](https://vercel.com)
+   - سجل الدخول بحساب GitHub
+   - اضغط "New Project"
+   - اختر repository الخاص بك
+   - أضف متغيرات البيئة:
+     - `VITE_SUPABASE_URL`
+     - `VITE_SUPABASE_ANON_KEY`
+   - اضغط "Deploy"
+
+### الطريقة 2: Netlify
+
+```bash
+# تثبيت Netlify CLI
+npm install -g netlify-cli
+
+# تسجيل الدخول
+netlify login
+
+# النشر
+netlify deploy --prod
+```
+
+## ⚙️ متغيرات البيئة
+
+أنشئ ملف `.env` في جذر المشروع:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+## 🗄️ قاعدة البيانات
+
+السكريبت الكامل لقاعدة البيانات موجود في:
+```
+supabase/schema.sql
+```
+
+لتطبيق السكريبت على Supabase:
+1. أنشئ مشروع جديد على [supabase.com](https://supabase.com)
+2. اذهب إلى SQL Editor
+3. نفذ السكريبت من `supabase/schema.sql`
+
+## 📱 الصفحات المتاحة
+
+- `/` - الصفحة الرئيسية
+- `/dashboard` - لوحة التحكم
+- `/financing` - التمويل
+- `/invest` - الاستثمار
+- `/zakat` - الزكاة
+- `/audit` - التدقيق الشرعي
+- `/profile` - الملف الشخصي
+- `/login` - تسجيل الدخول
+- `/register` - إنشاء حساب
+
+## 📄 الترخيص
+
+MIT License
+
+## 🤝 المساهمة
+
+المساهمات مرحب بها! الرجاء فتح Issue أو Pull Request.
+
+---
+
+**تم بناؤه بـ ❤️ للمجتمع الإسلامي**
